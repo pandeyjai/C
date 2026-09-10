@@ -14,6 +14,7 @@ int main(){
     scanf("%f",&c);
     printf("The average of %f,%f and %f is: %f\n",a,b,c,average(a,b,c));
     
+    
     return 0;
 }
 
